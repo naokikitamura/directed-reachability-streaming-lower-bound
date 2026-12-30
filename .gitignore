@@ -1,0 +1,11 @@
+.lake/
+*.olean
+*.ilean
+*.olean.*
+__pycache__/
+.DS_Store
+*.log
+*.aux
+.env
+credentials.json
+submission_receipt.json
