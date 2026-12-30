@@ -1,0 +1,6 @@
+PASS Definitions.hex_5e.hex_8f.Def_TCS500_A_Streams: original SHA-256 and body (normalized export import path)
+PASS Definitions.hex_2f.hex_55.Def_TCS500_A_Network: original SHA-256 and body (normalized export import path)
+PASS Definitions.hex_ec.hex_7f.Def_TCS500_A_Automata: original SHA-256 and body (normalized export import path)
+PASS Definitions.hex_59.hex_d0.Def_TCS500_A_Foundations: original SHA-256 and body (normalized export import path)
+PASS archived official theorem statement targets AtlasA.Stream.TCS6556; the unproved stub was not imported.
+Source: locally retained public snapshot at Formalpedia commit 919d330fa98a790175cff0dde487f3b2602b875f; live platform not authenticated.

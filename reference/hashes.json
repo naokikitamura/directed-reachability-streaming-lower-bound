@@ -1,0 +1,34 @@
+{
+  "Definitions.hex_5e.hex_8f.Def_TCS500_A_Streams": {
+    "url": "https://raw.githubusercontent.com/prove2me/formalpedia/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a/Definitions/hex_5e/hex_8f/Def_TCS500_A_Streams.lean",
+    "sha256": "47d6ac16ee9efd2d4e5efc243af37dfe38c32d1ff6163511a27ed12fba539225",
+    "local": "Definitions/Def_TCS500_A_Streams.lean",
+    "local_sha256": "872528d66930edc45e0a472f2af28a7eff22541e531ed318bf0510ceba310994",
+    "platform_url": "https://prove2.me/theorems/5e8f0344-0b51-52c9-aeb1-9e35d0805a84",
+    "platform_body_sha256": "f0abe15aa9f0e0b2fb10104cdf062e65728fc41b5a3393ce0f8242fac71a2b66"
+  },
+  "Definitions.hex_2f.hex_55.Def_TCS500_A_Network": {
+    "url": "https://raw.githubusercontent.com/prove2me/formalpedia/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a/Definitions/hex_2f/hex_55/Def_TCS500_A_Network.lean",
+    "sha256": "48c39057f6aac832f9e83e988adb5f656aeb36285f8a050ecb87deed326124ea",
+    "local": "Definitions/Def_TCS500_A_Network.lean",
+    "local_sha256": "1582f4d1597b4c66cb38ed286b051ca1df97a7322c12535f37bb4697c9fe375e",
+    "platform_url": "https://prove2.me/theorems/2f551d7c-b9a2-52de-b220-b0d1290ceee0",
+    "platform_body_sha256": "4eef883b504f88ac0e21d41fcb1633955bed70e336a5bc805a93c7501e4f57d9"
+  },
+  "Definitions.hex_ec.hex_7f.Def_TCS500_A_Automata": {
+    "url": "https://raw.githubusercontent.com/prove2me/formalpedia/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a/Definitions/hex_ec/hex_7f/Def_TCS500_A_Automata.lean",
+    "sha256": "ff97c6d9201b95f3b2b08bf4e5116883637d548960b335a5d23101ea95483644",
+    "local": "Definitions/Def_TCS500_A_Automata.lean",
+    "local_sha256": "ecf7bfa575eb19bed4de8d7f2c6c775098d33388574177c4b6da254ca43605f0",
+    "platform_url": "https://prove2.me/theorems/ec7fdfaa-8149-541f-bc54-133354cc6675",
+    "platform_body_sha256": "74229e63e030f90500bb36aec6b8bf4f210fa70dc5ff01fbac3b1f8e49da2a7b"
+  },
+  "Definitions.hex_59.hex_d0.Def_TCS500_A_Foundations": {
+    "url": "https://raw.githubusercontent.com/prove2me/formalpedia/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a/Definitions/hex_59/hex_d0/Def_TCS500_A_Foundations.lean",
+    "sha256": "edc28fb1634d07e6bdc660e03e2e1c1f8266f913ad23a46ed6481e22ba38cf2d",
+    "local": "Definitions/Def_TCS500_A_Foundations.lean",
+    "local_sha256": "fcc8b5b4d1143b988635ba0f61c1af453089f94199f8a4ac92cacc3df3f06aa4",
+    "platform_url": "https://prove2.me/theorems/59d04fc9-8a36-5937-a660-4117fc7edd1d",
+    "platform_body_sha256": "44d7357443398d3c2934e2ccfa3ec2efcc05738bb3fc3fe6a1bf86086a24b609"
+  }
+}
