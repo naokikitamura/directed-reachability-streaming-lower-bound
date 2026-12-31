@@ -1,2 +1,5 @@
 * text=auto eol=lf
 *.pdf binary
+
+*.zst binary
+*.zip binary
