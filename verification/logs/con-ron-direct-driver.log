@@ -1,0 +1,4 @@
+solution.ndjson: OK
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 20630 declarations (--verified)
+solution.ndjson: OK

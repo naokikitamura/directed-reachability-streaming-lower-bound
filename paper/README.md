@@ -1,0 +1,1 @@
+English public-review manuscript for TCS500 #285. Compile on a standard pdfLaTeX installation with pdflatex main.tex twice. See ../LICENSE-NOTE.md for the repository and separate paper-deposit licensing. The formal result has the exact scope described in the paper and verification report.

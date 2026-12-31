@@ -1,0 +1,15 @@
+allowedControl exit=0
+theorem allowedControl (P : Prop) : Eq P (And P True) := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+Checked 15 declarations with no errors
+badControl exit=1
+Error: export file declares unpermitted axiom "disallowedControl"
+
+run with `-h` or `--help` for help
+illTyped exit=101
+
+thread 'thread_0' (61) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

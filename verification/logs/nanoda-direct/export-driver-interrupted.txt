@@ -1,0 +1,4 @@
+mode=direct
+stage=export
+exit=2
+elapsed_seconds=65

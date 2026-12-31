@@ -1,0 +1,117 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\code}[1]{\texttt{#1}}
+\title{An AI-led Lean formal disproof of near-linear-space, polylogarithmic-pass directed reachability}
+\author{Naoki Kitamura\\\small Human contributor and contact: \url{https://github.com/naokikitamura}}
+\date{31 December 2026}
+\setlength{\emergencystretch}{4em}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present an AI-led formal proof candidate for the negative answer to TCS500 problem 285 (TCS-6556). The proposition asks for a uniform randomized insertion-only streaming algorithm for directed source-to-target reachability with near-linear working space and polylogarithmically many forward passes, bounded error on every fixed input and worst-case resource bounds. The submitted artifact proves the negation of the pinned official Lean proposition. It constructs a finite recursive communication experiment and two legal graph distributions, then simulates the official streaming machine and derives a contradiction in total variation distance. An archived independent clean modular build succeeded. A new local check of the unchanged direct submission succeeded, and Nanoda replayed 21,960 declarations with no errors. The direct export also passed con-ron in verified mode. The final theorem uses only the three standard Lean axioms reported below. The mathematical exposition and formal proof were AI-generated under human direction. The human contributor has not completed detailed understanding or review of the proof. External solution acceptance, detailed mathematical review, and comprehensive novelty assessment remain outstanding.
+\end{abstract}
+\noindent\textbf{Keywords:} directed reachability; multipass graph streaming; communication complexity; lower bounds; Lean; AI-led research.\\
+\textbf{MSC 2020:} 68Q17, 68Q85, 68R10, 03B35.
+\section{Problem and context}
+Directed reachability asks whether a directed path from a designated vertex $s$ to $t$ exists. In a semi-streaming regime the input can be scanned repeatedly while the working memory is limited to the number of vertices times a fixed polynomial in its logarithm. A central distinction is between a lower bound for a fixed number of passes and the exclusion of all fixed polylogarithmic pass counts. The latter is the target here. Earlier multipass lower bounds include Guruswami and Onak \cite{go}, the two-pass work of Assadi and Raz \cite{ar}, the almost-quadratic space lower bound for $o(\sqrt{\log n})$ passes of Chen et al. \cite{chen}, and the survey by Assadi \cite{survey}. Ghosh and Janfaza \cite{gj} also describe the remaining gap between polylogarithmic lower bounds and polynomial upper bounds. Hoppenworth et al. \cite{h} give a subpolynomially corrected $n^{1/3}$-pass upper bound for semi-streaming reachability and shortest paths. Their discussion identifies the prior $\Omega(\log n/\log\log n)$ pass lower bound in near-linear space. We make no priority claim based solely on this focused literature check.
+
+\begin{theorem}[Official target, certified in the attached Lean artifact]\label{thm:main}
+There is no uniform randomized streaming machine and fixed natural constants $C,a,b$ meeting the requirements of the pinned TCS500 TCS-6556 proposition. In particular, the requested simultaneous budgets are \(Cn\,\operatorname{logSize}(n)^a\) bits and \(C\,\operatorname{logSize}(n)^b\) forward passes, with success probability at least $2/3$ on every legal input and fixed edge order.
+\end{theorem}
+The formal statement, rather than a reformulation of a streaming model, governs this claim. Inputs are loopless directed graphs on $n\ge2$ labeled vertices with distinct $s,t$; a list is a permutation of the graph's arc list. The input is read-only, each pass scans the same ordering, and the parameters $n,s,t$ are available separately. The official model supplies fair random bits and permits unrestricted terminating computation between observations. It requires one final output bit and bounds resources on every execution. The proof uses precisely the published definition \cite{tcs,formal}, not a stronger model in which the algorithm must output a path.
+
+\section{Finite communication theorem}
+The key independent object is a hard pair of finite input laws. Let $k\ge12$, $r=2^k$, and
+\[
+ N=2^{393216k},\qquad I=N2^{8192k}.
+\]
+There are legal distributions $D_0,D_1$ on distinct-labeled $N$-vertex directed reachability inputs, with the same source and sink and with reachability value respectively zero and one. Every sample is represented by a pair of private arc lists, the stream being their concatenation. A deterministic alternating protocol has a transcript on a common finite alphabet. The message count includes its initial message, and the trace-width bound charges the full encoded transcript.
+\begin{lemma}[Finite hard pair]\label{lem:hard}
+For each $k\ge12$, there are $D_0,D_1$ as above such that the transcript laws $P_0,P_1$ of any allowed deterministic alternating protocol of at most $r$ messages and trace width at most $I$ satisfy
+\[
+\TV(P_0,P_1)=\tfrac12\sum_{y}|P_0(y)-P_1(y)|\le\tfrac16.
+\]
+\end{lemma}
+This is the exact content of \verb|Reach285.RecGraph.hardAt_root| via the definition \verb|HardAt| in \verb|Reduction.lean|. It is proved by a concrete construction; it is not an assumption used to prove Theorem~\ref{thm:main}.
+\subsection{Information and recursion}
+The construction is organized around a finite family of experiments with a hidden Boolean label and auxiliary raw inputs. In the finite proof infrastructure, $\mathrm{Hu}$ is a uniform hardness property for the observation of a bounded-budget communication protocol. The budget is charged on prefixes of the transcript, not only on the final output. The proof does not assume that raw inputs are independent once a transcript has been observed.
+The base experiment uses finite conditional laws, Hellinger distances, information quantities, likelihood-ratio reweighting and distribution switches. Its bound is established as \verb|Base.lemma2_Hu_leaf|. The recursive selection and OR operations transfer budgets and account for the accumulated error: the relevant statements are \verb|SelectFamily.lemma3| and \verb|OrFamily.lemma4|. These are combined in a scheduled recursive tree with bounded depth (at most $4k$ at the root). The parameter estimates and the root error inequality appear in the root arithmetic and error modules. In particular the concrete family and prefix budget, with the original notation retained in the code, satisfy
+\begin{verbatim}
+theorem root_Hu_small (k : Nat) (hk : 12 <= k) :
+  Hu (D H0_pos (rootTree k) candidates_pos)
+    0 (2^k) (rootInfo k) (1/6)
+\end{verbatim}
+Here the display uses ASCII for the order relation only; the attached Lean source is authoritative.
+\subsection{Realization by graphs}
+The abstract finite raw-input construction is realized by actual directed graphs, not an oracle call to a communication problem. Each node of the recursive construction has a graph realization on public coordinates. The quotient and clock bookkeeping control the vertex budget and retain the labeled reachability condition. The graph union is formed from local arc generators; ownership is verified so that the two private lists give a legal stream. The root law is restricted to its positive support by \verb|graphSamples|, and \verb|graphSamples_expectation| proves that the relevant expectations are unchanged by that restriction. The transcript law is identified with the official graph law by \verb|graph_traceLaw|. Thus a distinction between the raw labels is a distinction between reachability values, rather than just a property of an unimplemented random experiment.
+\subsection{Transfer to alternating protocols}
+The alternating-protocol class used by the streaming simulation is embedded into the finite framework by \verb|AltEmbed.alternating_bound|. It recovers the transcript and bounds the prefix information by the encoded trace width. For $k\ge12$, \verb|root_Hu_small| supplies the uniform $1/6$ bound. Combining this with the graph-law identification proves \verb|root_hardPair| and then Lemma~\ref{lem:hard}. All of these steps are kernel-checked declarations in the archived modular proof. The named declarations, exact types and dependencies provide a way to inspect the entire finite argument; this prose is a roadmap, not a claim to reproduce every formal intermediate lemma.
+\section{Streaming simulation and contradiction}
+Assume the positive official proposition for a particular machine and fixed constants $C,a,b$. The deterministic protocol after fixing randomness simulates each pass: Alice processes her local part, transfers the encoded machine state to Bob, and Bob processes his local part. A pass boundary transfers the appropriate state back. The actual proof encodes the machine's working-tape contents, state, parameter and input-head information and other relevant components. It proves equality with the run of the official machine, including the output and halting semantics. With $P$ passes and space bound $S$, the number of messages is at most $2P+1$; the cost of the full record is the function \verb|recordWidth| used in \verb|hardPair_excludes|.
+\paragraph{Randomness.}
+The official success predicate is defined using finite observations of the random computation. For the two finite sample supports, the argument chooses a common finite cutoff and random table. The correctness guarantee yields an output separation in the two experiments. Averaging fixes one table for which the transcript laws have total variation strictly greater than $1/6$; it does not require a single table good on all inputs. This is the role of \verb|Samples.guarantees|, \verb|samples_gap|, and \verb|fixed_gap|. The separation follows by testing the final output, a function of the transcript.
+\paragraph{Resource inequality.}
+For fixed $C,a,b$ and machine, on the subsequence $N=2^{393216k}$ the logarithmic factors are polynomial in $k$. The bounds \verb|public_budget| and \verb|recordWidth_bound| verify that for all sufficiently large $k$,
+\[
+ 2P+1\le 2^k,\qquad
+ \text{record width}\le N2^{8192k}.
+\]
+Thus \verb|hardPair_excludes| gives a contradiction with Lemma~\ref{lem:hard}. The formal theorem
+\verb|official_excludes_hard| states that the claimed machine would exclude all sufficiently late hard pairs. But \verb|v7Root| supplies hard pairs arbitrarily late by taking $k\ge12$. Applying the already-verified reduction completes Theorem~\ref{thm:main}.
+\section{Exact Lean statement and checking}
+The authoritative declaration is
+\begin{verbatim}
+theorem solution : Not AtlasA.Stream.TCS6556 :=
+  Reach285.not_TCS6556_of_v7Root Reach285.v7Root
+\end{verbatim}
+The original positive proposition is defined in \verb|Definitions/Def_TCS500_A_Streams.lean|. The negative theorem has no additional hypotheses. The actual Lean source uses the Unicode negation symbol; the corresponding formula is $\neg\,\texttt{AtlasA.Stream.TCS6556}$.
+\begin{center}
+\small
+\begin{tabular}{ll}
+\hline
+Toolchain & Lean 4.33.1 \\
+Mathlib revision & \verb|0df444a360eaa60ab8c11dca51a86af692955474| \\
+Archived clean modular build & 2,140 jobs; exit 0 \\
+Archived axiom report list & 1,179 theorem reports \\
+Final dependencies & \verb|propext, Classical.choice, Quot.sound| \\
+Expanded target & checked in archived Lean run \\
+Direct submission & newly checked in Lean \\
+Nanoda, direct & 21,960 declarations, no errors \\
+Con-ron, direct & 20,630 declarations accepted \\
+\hline
+\end{tabular}
+\end{center}
+The archived independent modular build rebuilt the project-specific modules under the pinned toolchain and cached dependencies. The new verification on 31 December 2026 (JST) checked all 139 frozen proof/configuration hashes and independently retrieved the four pinned official model definition bodies. The positive benchmark stub was inspected as text and is never imported. A new direct-submission copy was elaborated in Lean after byte-prefix verification (821,328 unchanged submission bytes), with only type and axiom queries appended.
+
+The pinned proof-term exporter \verb|lean4export| (revision
+\url{https://github.com/leanprover/lean4export/tree/15f6055e299ad5b89345e533cc2192f4cc00f659})
+serializes the theorem and all transitive dependencies. The Rust checker Nanoda 0.4.33 (source revision
+\url{https://github.com/ammkrn/nanoda_lib/tree/7aa17cf6d5aca6a298db935f5a317076db2d1e25})
+rechecked the direct export under a strict three-axiom allowlist. Every other axiom is a hard error. The declaration count includes upstream Lean and Mathlib declarations. Small diagnostic tests accepted a valid proof and rejected a forbidden axiom and an intentionally ill-typed proof.
+The direct proof export also passed con-ron in verified mode (revision \url{https://github.com/leanprover/con-ron/tree/3f22699b8fd370f97fa9a784f7df7c5decf8e100}).
+The raw export-driver interruption and resumption are recorded in the logs. The unchanged export was fully replayed. The new kernel replay is of the assembled direct proof, rather than a claim of a new modular replay. Raw logs, configuration, input hashes, checker versions and reproduction procedures accompany the release. The checks depend on faithful export of the compiled Lean environment and the kernel implementations; they cannot establish the correspondence to every informal model, correct prose, mathematical novelty, or external acceptance.
+
+\section{Scope, novelty, and review}
+The formal target is a decision problem with adversarial edge order and all fixed polylogarithmic pass counts, not a fixed-pass bound or a promise on particular graph families. The finite hard-pair lemma is on an explicit subsequence of graph sizes. That is enough to negate a single uniform algorithm with universal guarantees. We do not claim an optimal space--pass tradeoff at every graph size, a separate uniqueness-of-path assertion from earlier drafts, or stronger claims in other research drafts. The attached proof is the complete machine-readable certificate for the stated target; the prose is a proof overview. If the official model faithfully captures the intended question and the construction survives external scrutiny, the result would exclude a near-linear-space, polylogarithmic-pass algorithm and close the qualitative gap identified by the problem. A full priority assessment and independent mathematical scrutiny have not yet been completed.
+\section*{AI and human contribution disclosure}
+The human contributor, Naoki Kitamura, set the research question, directed AI work, managed progress and made the decision to prepare the work for public review. According to the contributor, GPT-6.3 Astra (ChatGPT) was used in the research project for AI-led discovery, proof construction, drafting, Lean implementation and verification assistance. Exact per-stage model and run records have not been independently recovered. The actual type and axiom checks were executed by Lean and the recorded independent checker implementations. The human contributor has not completed detailed understanding or verification of the proof; the intended Hexagon disclosure is primarily AI-generated text and no parts of the proof fully understood, subject to the contributor's confirmation. The human is listed as the contributor/contact, not as a claim of conventional sole mathematical authorship. This is an unrefereed solution candidate; independent scrutiny of the finite communication construction, model correspondence, formal certificate and prior work is explicitly invited.
+\section*{Artifact and contact}
+Code and reproducibility materials are intended for
+\href{https://github.com/naokikitamura/directed-reachability-streaming-lower-bound}{GitHub: directed-reachability-streaming-lower-bound}.
+The accompanying Lean archive is sufficient to identify the precise certified proposition even before a public release link is available. The planned release is v1.0.0. Contact and correction requests may be directed via the GitHub repository issues page once public. No Hexagon identifier, DOI, Prove2Me acceptance, or TCS500 recognition is claimed. The official definition sources retain their attribution and license.
+\begin{thebibliography}{9}
+\bibitem{go} V. Guruswami and K. Onak. Superlinear lower bounds for multipass graph processing. Algorithmica, 2016. \url{https://arxiv.org/abs/1212.6925}.
+\bibitem{ar} S. Assadi and R. Raz. Near-quadratic lower bounds for two-pass graph streaming algorithms. 2020. \url{https://arxiv.org/abs/2009.01161}.
+\bibitem{chen} L. Chen, G. Kol, D. Paramonov, R. R. Saxena, Z. Song and H. Yu. Almost optimal superconstant-pass streaming lower bounds for reachability. SIAM Journal on Computing, 55(4), 2026. \url{https://doi.org/10.1137/21M1417740}.
+\bibitem{gj} P. Ghosh and A. Janfaza. Square-root pass semi-streaming algorithms for digraph problems. 2026. \url{https://arxiv.org/abs/2611.03594}.
+\bibitem{survey} S. Assadi. Recent advances in multi-pass graph streaming lower bounds. ACM SIGACT News 54(3), 2023. \url{https://par.nsf.gov/servlets/purl/10488812}.
+\bibitem{h} G. Hoppenworth, G. Z. Li, S. Mahabadi and J. Tarnawski. Semi-streaming reachability and shortest paths in $n^{1/3+o(1)}$ passes. 2026. \url{https://arxiv.org/abs/2611.05061}.
+\bibitem{tcs} V. Rozho\v{n}. TCS500, TCS-6556. \url{https://vaclavrozhon.github.io/TCS500/#TCS-6556}.
+\bibitem{formal} Prove2Me/Formalpedia. TCS500.Atlas.TCS6556 and fixed definition snapshot. \url{https://prove2.me/theorems/497f44ce-e0b0-5318-b231-1e1e68325eeb}. See the attached artifact for full snapshot and original source hashes.
+\end{thebibliography}
+\end{document}

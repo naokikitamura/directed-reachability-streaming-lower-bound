@@ -1,0 +1,25 @@
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded find-msvc-tools v0.1.12
+  Downloaded mimalloc v0.1.52
+  Downloaded shlex v2.0.1
+  Downloaded cc v1.4.5
+  Downloaded libmimalloc-sys v0.1.49
+   Compiling find-msvc-tools v0.1.12
+   Compiling shlex v2.0.1
+   Compiling cc v1.4.5
+   Compiling con-ron-core v0.1.0 (/workspace/scratch/95d040166ea8/toolwork/con-ron/crates/con-ron-core)
+   Compiling libmimalloc-sys v0.1.49
+   Compiling mimalloc v0.1.52
+   Compiling con-ron-dump v0.1.0 (/workspace/scratch/95d040166ea8/toolwork/con-ron/crates/con-ron-dump)
+   Compiling con-ron v0.1.0 (/workspace/scratch/95d040166ea8/toolwork/con-ron/crates/con-ron)
+warning: unused dependency `mimalloc`
+  --> crates/con-ron-dump/Cargo.toml:26:1
+   |
+26 | mimalloc = { version = "0.1.52", optional = true }
+   | ^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `mimalloc`
+warning: `con-ron-dump` (manifest) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 4m 06s

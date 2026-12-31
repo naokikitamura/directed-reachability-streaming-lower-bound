@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "version": "4.33.1"
+    }
+  },
+  "counts": {
+    "types": 593,
+    "ctors": 735,
+    "recs": 595,
+    "def": 5597,
+    "thm": 14419,
+    "axiom": 3,
+    "opaque": 14,
+    "quot": 4
+  },
+  "declarations": 21960,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorem": "solution",
+  "type": "Not AtlasA.Stream.TCS6556",
+  "value": "Reach285.not_TCS6556_of_v7Root Reach285.v7Root",
+  "selected_theorems": [
+    "Reach285.RecGraph.hardAt_root",
+    "Reach285.RecGraph.root_Hu_small",
+    "Reach285.not_TCS6556_of_v7Root",
+    "Reach285.v7Root",
+    "solution"
+  ]
+}

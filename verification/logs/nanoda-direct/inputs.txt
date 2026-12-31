@@ -1,0 +1,19 @@
+TCS500 #285 / direct
+2026-12-31T05:23:30Z
+Linux x86_64
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  lean4export
+7af28fabc49b12fbc9b187c06a8ec0f0683cffc90d0b4b8de81e5d9f437af824  nanoda_bin
+Verified 4 fixed files and 4 Lean definitions.
+Verified 139 frozen proof/configuration files.
+f11e8b10b40e355a91322eb9c31e868d67256fc4b6576c295a8932c82371588b  checks/proof10.sha256
+1011b12c7091ddf87f2c3e9549e1a196f502591664ace841efa5b139856b0287  checks/ExactTarget.lean
+99c53dafb7b133220d565f66a1b750a90427d719c97d354bcc729ea4a91878d8  reference/hashes.json
+e700a1856ce8218f07fe9eb732e3a1c7757411de131cd873f83a902e0f842cf1  reference/statement.txt
+stage=complete
+exit=0
+Direct285.lean: OK
+Direct285.olean: OK
+lean.log: OK
+9b54771b4b008d8d940d6fa211e34b5fbbb0101d80784210c7d63ecae41f90c4  submissions/prove2me/solution.lean

@@ -1,14 +1,9 @@
-# AI assistance and review
+# AI-led research and human review disclosure
 
-Naoki Kitamura is the named human author of this formalization. AI-assisted
-research conversations were used in developing the mathematical proof
-strategy, implementing and debugging the Lean formalization, and preparing
-reproducibility and release materials. AI systems are not listed as authors.
+Human contributor/contact: Naoki Kitamura.
 
-The code's verification status and its research review status are separate.
-The release records local machine verification against the pinned official
-statement, as detailed in [Independent verification](INDEPENDENT_VERIFICATION.md).
-It does not certify independent human review of the entire proof, external
-peer review, acceptance by Prove2Me, or scientific priority over other
-results. The formalization should be assessed using the exact theorem,
-the frozen definitions and the reproducible verification procedure.
+The research was AI-led. The contributor reports using GPT-6.3 Astra (ChatGPT) in the distributed-matroid research project. AI contributed to discovering the candidate result, constructing mathematical arguments, drafting the manuscript, implementing the Lean proof, and assisting with verification and debugging. The human set the research questions, directed the AI, managed progress, and made decisions about preparing the artifacts for public review. Exact model/version assignments to individual stages, raw prompts and complete run records have not been independently recovered. The present publication materials and source/log re-audit were also prepared with AI assistance. The actual formal checking was performed by Lean and the recorded independent checker implementations. The archived independent modular Lean build completed 2,140 jobs and 1,179 original theorem reports. On 31 December 2026 (JST), the byte-identical 821,328-byte direct submission was newly elaborated and its final theorem replayed in Nanoda 0.4.33. Nanoda checked 21,960 declarations with no errors, using only propext, Classical.choice and Quot.sound. The direct proof export also passed con-ron in verified mode (20,630 declarations reported as accepted, exit 0; commit 3f22699b8fd370f97fa9a784f7df7c5decf8e100). The original source and official definition snapshots were re-audited. A new modular replay is not claimed. The exact check commands, versions, hashes and raw logs accompany this release.
+
+The human contributor has not completed detailed understanding or mathematical scrutiny of the proof. Listing the human as a contributor/contact or in software citation metadata does not assert sole conventional mathematical authorship. No external peer review, Prove2Me acceptance or TCS500 recognition has been obtained. Independent mathematical and formal scrutiny is requested. The formal certificate is limited to the exact pinned proposition and the stated trusted environment; it cannot by itself establish model correspondence with every informal formulation, novelty, priority, or correctness of every sentence in the prose.
+
+Intended Hexagon disclosure, to be confirmed by the contributor at submission: Primarily AI-generated text; Human understanding: no parts. Do not choose the second label if it misstates actual understanding.

@@ -1,0 +1,4 @@
+mode=direct
+stage=complete
+exit=0
+elapsed_seconds=92

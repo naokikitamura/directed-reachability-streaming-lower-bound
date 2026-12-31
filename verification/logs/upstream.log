@@ -1,0 +1,5 @@
+PASS Definitions/Def_TCS500_A_Streams.lean upstream SHA-256 47d6ac16ee9efd2d4e5efc243af37dfe38c32d1ff6163511a27ed12fba539225; normalized body identical
+PASS Definitions/Def_TCS500_A_Network.lean upstream SHA-256 48c39057f6aac832f9e83e988adb5f656aeb36285f8a050ecb87deed326124ea; normalized body identical
+PASS Definitions/Def_TCS500_A_Automata.lean upstream SHA-256 ff97c6d9201b95f3b2b08bf4e5116883637d548960b335a5d23101ea95483644; normalized body identical
+PASS Definitions/Def_TCS500_A_Foundations.lean upstream SHA-256 edc28fb1634d07e6bdc660e03e2e1c1f8266f913ad23a46ed6481e22ba38cf2d; normalized body identical
+PASS public pinned target stub has positive type AtlasA.Stream.TCS6556; SHA-256 30802f6dc8d01ecc21a83a551d1640f652f8aee07a70c82bf3627839aaaccca0. Stub was read only as text and never used in the proof.

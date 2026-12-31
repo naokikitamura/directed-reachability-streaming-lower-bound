@@ -1,0 +1,3 @@
+allowedControl exit=0
+badControl exit=1
+illTyped exit=101
