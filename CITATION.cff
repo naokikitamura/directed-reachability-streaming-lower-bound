@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this formalization, please cite this version."
+message: "If you use this AI-led formal artifact, please cite this version; the listed person is its human contributor/contact."
 title: "A Lean-Verified Lower Bound for Semi-Streaming Directed Reachability"
 type: software
 authors:

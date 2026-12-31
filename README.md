@@ -2,13 +2,15 @@
 
 **TCS500 #285 · TCS-6556**
 
-**Author:** Naoki Kitamura · **Version:** 1.0.0 · **License:** [Apache-2.0](LICENSE)
+**Human contributor/contact:** Naoki Kitamura · **Version:** 1.0.0 · **License:** [Apache-2.0](LICENSE)
 
-This repository contains a complete Lean 4 proof of the negative answer to TCS500 problem #285, *Directed reachability with nearly linear memory and polylogarithmic passes*, with respect to the benchmark's official formal statement.
+This repository contains an AI-led Lean 4 formal proof candidate for the negative answer to TCS500 problem #285, *Directed reachability with nearly linear memory and polylogarithmic passes*, with respect to the benchmark's official formal statement.
 
 The result rules out a uniform randomized insertion-only streaming algorithm that, on every finite loopless directed graph and every fixed adversarial edge order, simultaneously uses $O(n\log^a(n+2))$ bits of working memory and $O(\log^b(n+2))$ forward passes for fixed constants $a,b$, and decides directed $s$–$t$ reachability with probability at least $2/3$, in the official streaming-machine model. The space and pass guarantees are worst-case. No restriction on intermediate computation time is added.
 
 The question and formal statement can be found at [TCS500](https://vaclavrozhon.github.io/TCS500/#TCS-6556) and [Prove2Me](https://prove2.me/theorems/497f44ce-e0b0-5318-b231-1e1e68325eeb), respectively.
+
+**Review status:** AI-led research; the human contributor has not completed detailed mathematical understanding or review. The recorded formal checks passed; external recognition and comprehensive novelty review are pending. See [AI disclosure](docs/AI_AND_REVIEW.md).
 
 ## Main theorem
 
@@ -29,20 +31,19 @@ The core finite communication result is [`Reach285.RecGraph.hardAt_root`](Reach2
 
 ## Verification status
 
-Version 1.0.0 is prepared from the frozen v7 Lean checkpoint 10 (2026-12-30). The four official definitions, all 123 proof modules, main import file, and original checking programs are byte-identical to the completed checkpoint. The prior Japanese draft and private development instructions are deliberately not distributed.
+The archived independent modular Lean build completed 2,140 jobs and 1,179 original theorem reports. On 31 December 2026 (JST), the byte-identical 821,328-byte direct submission was newly elaborated and its final theorem replayed in Nanoda 0.4.33. Nanoda checked 21,960 declarations with no errors, using only propext, Classical.choice and Quot.sound. The direct proof export also passed con-ron in verified mode (20,630 declarations reported as accepted, exit 0; commit 3f22699b8fd370f97fa9a784f7df7c5decf8e100). The original source and official definition snapshots were re-audited. A new modular replay is not claimed. The exact check commands, versions, hashes and raw logs accompany this release.
 
 | Check | Result |
 | --- | --- |
-| Lean toolchain | `leanprover/lean4:v4.33.1` |
-| Mathlib commit | `0df444a360eaa60ab8c11dca51a86af692955474` |
-| Independent clean project build | 2,140 jobs completed successfully |
-| Original proof-report list | 1,179 declarations checked |
-| Axiom union | `propext`, `Classical.choice`, `Quot.sound` |
-| Full expanded target | Independently type-checked |
-| Direct Prove2Me-style single-file disproof | Locally type-checked |
-| Prove2Me server acceptance / peer review | Not yet obtained |
+| Frozen proof and official definitions | 139 SHA-256 matches, four upstream definition bodies match |
+| Modular Lean | Archived 2,140-job build, 1,179 axiom queries, expanded target checked |
+| New direct Lean check | Passed |
+| Nanoda | 21,960 direct exported declarations; no errors |
+| Con-ron | Accepted in verified mode |
+| Final axioms | `propext`, `Classical.choice`, `Quot.sound` |
+| External recognition | Pending |
 
-The independent local run used a new extraction of the checkpoint, rebuilt all project-specific modules, and reused only the pinned Lean toolchain and dependency cache. The full build and axiom logs are included. A local verification is not the same as an externally accepted solution or peer-reviewed research.
+See [verification report](docs/INDEPENDENT_VERIFICATION.md), [Nanoda raw log](verification/logs/nanoda-direct/nanoda.log) and [reproduction commands](verification/REPRODUCE.md). The complete source and a compressed replayable direct proof export are included. The English public-review manuscript is in [paper](paper/).
 
 ## Reproduce the verification
 
@@ -84,7 +85,7 @@ python3 tools/audit.py checks/reproduced.txt
 lake env lean -DautoImplicit=false checks/ExactTarget.lean
 ```
 
-The build checks the positive target, all 1,179 recorded proof axioms, the streaming bridge, the communication lower bound and the final negative solution. `ExactTarget.lean` independently spells out the entire quantified positive statement and proves its negation using `solution`. On Linux, the recorded independent rebuild took about seven minutes on the available environment. Compilation generates ordinary linter, deprecated-import and evaluation-threshold warnings; none is a proof error or an admission.
+The build checks the exact target proposition and its negation, all 1,179 recorded proof axiom queries, the streaming bridge, the communication lower bound and the final negative solution. `ExactTarget.lean` independently spells out the entire quantified positive statement and proves its negation using `solution`. On Linux, the recorded independent rebuild took about seven minutes on the available environment. Compilation generates ordinary linter, deprecated-import and evaluation-threshold warnings; none is a proof error or an admission.
 
 Optional direct final check:
 
@@ -92,6 +93,8 @@ Optional direct final check:
 lake build Reach285
 lake env lean -DautoImplicit=false checks/Final.lean
 ```
+
+For the independent Nanoda and con-ron kernel replay, follow [the verification guide](verification/REPRODUCE.md). A separate compressed proof export is available in [verification/replay](verification/replay/README.md).
 
 ## Repository guide
 
@@ -108,13 +111,16 @@ lake env lean -DautoImplicit=false checks/Final.lean
 | `checks/proof10.sha256` | Frozen proof and configuration hashes |
 | `docs/PROOF_OVERVIEW.md` | Mathematical proof outline |
 | `docs/INDEPENDENT_VERIFICATION.md` | Scope and results of release verification |
+| `verification/logs/` | Fresh direct Lean, Nanoda and con-ron raw logs and configuration |
+| `verification/replay/` | Compressed proof export, hash and replay instructions |
+| `submissions/` | Draft metadata and service submission materials |
 | `reference/PROVENANCE.md` | Official target, source snapshot, and attribution |
 
 ## Scope, attribution, and citation
 
-The proof settles the exact pinned formal statement. It does not assert the optimal space–pass trade-off for every graph size, the separate v7 path-uniqueness claim, stronger bounds from other drafts, or a solution to TCS500 #250. The source headers and [provenance note](reference/PROVENANCE.md) identify the original TCS500/Formalpedia model definitions; the relevant third-party license is preserved. Some internal source comments describe intermediate development states; the final theorem and verification log are authoritative for this checkpoint.
+The recorded Lean checks and independent direct-proof replays establish the negation of the exact pinned formal statement, conditional on the trusted Lean environment. It does not assert the optimal space–pass trade-off for every graph size, the separate v7 path-uniqueness claim, stronger bounds from other drafts, or, by itself, a solution to TCS500 #250. The separate #250 companion candidate is outside the scope of this release. The source headers and [provenance note](reference/PROVENANCE.md) identify the original TCS500/Formalpedia model definitions; the relevant third-party license is preserved. Some internal source comments describe intermediate development states; the final theorem and verification log are authoritative for this checkpoint.
 
-## Author, citation and license
+## Contributor, citation and license
 
 **Naoki Kitamura.** *A Lean-Verified Lower Bound for Semi-Streaming Directed Reachability*. Version 1.0.0. Lean 4 formalization of TCS500 #285 (TCS-6556).
 

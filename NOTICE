@@ -1,7 +1,7 @@
 A Lean-Verified Lower Bound for Semi-Streaming Directed Reachability
 Copyright 2026 Naoki Kitamura (original contributions, to the extent covered by copyright)
 
-This release is distributed under the Apache License, Version 2.0.
+The original code and repository documentation use the Apache License, Version 2.0. The manuscript in paper/ is a public-review draft; see LICENSE-NOTE.md for contributor confirmation and separate paper deposit licensing.
 
 The four third-party definitions in Definitions/ are derived from the
 TCS500 formalization by Václav Rozhoň and the Prove2Me/Formalpedia
