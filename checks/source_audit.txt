@@ -1,0 +1,4 @@
+#285: 128 Lean files scanned (definitions, proof modules, root imports); source token findings {}
+#285 frozen ZIP SHA-256: 71bf5e482a433dd559ab6c69f80332015af9a36fa3ef4de31d8e585ae60b551d
+Previous GitHub download SHA-256: cf2fce6a3fae8cb73a401f8bf0ea20adf8b90804eda22bd692cf1cc38c97d491
+Lexical scan is not a kernel check, but distinguishes comments and string contents from the named placeholder/axiom tokens. The archived axiom audits concern the final theorem and checked declarations.

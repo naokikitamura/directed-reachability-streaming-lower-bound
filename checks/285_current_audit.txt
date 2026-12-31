@@ -1,0 +1,5 @@
+Verified 4 fixed files and 4 Lean definitions.
+Verified 139 frozen proof/configuration files.
+Checked 1179 theorem reports. Axiom union: Classical.choice, Quot.sound, propext.
+Final solution: Classical.choice, Quot.sound, propext.
+Verified: solution : ¬ AtlasA.Stream.TCS6556.
