@@ -1,0 +1,637 @@
+{
+  "target_id": "497f44ce-e0b0-5318-b231-1e1e68325eeb",
+  "proof_type": "disprove",
+  "target_type": "¬ AtlasA.Stream.TCS6556",
+  "module_order": [
+    "Reach285.Tape",
+    "Reach285.Window",
+    "Reach285.Bounds",
+    "Reach285.Packet",
+    "Reach285.StreamFacts",
+    "Reach285.InputSize",
+    "Reach285.Wire",
+    "Reach285.LocalStep",
+    "Reach285.Block",
+    "Reach285.Protocol",
+    "Reach285.Coins",
+    "Reach285.Adaptive",
+    "Reach285.Clock",
+    "Reach285.Simulation",
+    "Reach285.OutputGap",
+    "Reach285.Success",
+    "Reach285.Alternating",
+    "Reach285.Samples",
+    "Reach285.FixedCoins",
+    "Reach285.Budget",
+    "Reach285.Reduction",
+    "Reach285.Marginal",
+    "Reach285.KL",
+    "Reach285.Entropy",
+    "Reach285.InfoChain",
+    "Reach285.TraceInfo",
+    "Reach285.Reweight",
+    "Reach285.FairSites",
+    "Reach285.Hellinger",
+    "Reach285.ForgetSite",
+    "Reach285.ArcSplit",
+    "Reach285.FiveLayers",
+    "Reach285.Independent",
+    "Reach285.Rectangle",
+    "Reach285.Switch",
+    "Reach285.Pinsker",
+    "Reach285.Move",
+    "Reach285.MatrixCost",
+    "Reach285.Matching",
+    "Reach285.BaseBound",
+    "Reach285.ForceEvent",
+    "Reach285.SplitDraw",
+    "Reach285.BaseMatrix",
+    "Reach285.ForceBits",
+    "Reach285.BaseInputs",
+    "Reach285.BaseProtocol",
+    "Reach285.BaseCosts",
+    "Reach285.MarkedLaw",
+    "Reach285.SwapSites",
+    "Reach285.BaseTransfer",
+    "Reach285.BaseBudget",
+    "Reach285.BaseAverage",
+    "Reach285.KernelReweight",
+    "Reach285.BaseObservation",
+    "Reach285.BaseDialogue",
+    "Reach285.JointInfo",
+    "Reach285.ConditionalJoint",
+    "Reach285.AcceptInfo",
+    "Reach285.CorrectionInfo",
+    "Reach285.MultiRound",
+    "Reach285.HardnessProperty",
+    "Reach285.AlternatingEmbed",
+    "Reach285.DeterministicLaw",
+    "Reach285.EmbedBudget",
+    "Reach285.BaseSamples",
+    "Reach285.BasePadded",
+    "Reach285.Coordinates",
+    "Reach285.CoordinateBounds",
+    "Reach285.Directions",
+    "Reach285.GraphShape",
+    "Reach285.GraphCoordinates",
+    "Reach285.GraphArcs",
+    "Reach285.GraphBudget",
+    "Reach285.GraphLocal",
+    "Reach285.Energy",
+    "Reach285.GeometricEnergy",
+    "Reach285.GraphTrace",
+    "Reach285.TraceSegments",
+    "Reach285.TraceEnergy",
+    "Reach285.MacroEnergy",
+    "Reach285.WalkBridge",
+    "Reach285.ChildProduct",
+    "Reach285.ChildSampling",
+    "Reach285.RoundBudget",
+    "Reach285.OrFamily",
+    "Reach285.SelectBudget",
+    "Reach285.SelectFamily",
+    "Reach285.BaseFamily",
+    "Reach285.LogicalSuccess",
+    "Reach285.LogicalSupport",
+    "Reach285.ZeroRecovery",
+    "Reach285.MixedCopies",
+    "Reach285.MixedSegments",
+    "Reach285.MixedPaths",
+    "Reach285.ReverseSuccess",
+    "Reach285.GraphCorrectness",
+    "Reach285.RecursiveSamples",
+    "Reach285.GraphHardPair",
+    "Reach285.Schedule",
+    "Reach285.TreeNumerics",
+    "Reach285.RecursionTree",
+    "Reach285.ConcreteSamples",
+    "Reach285.PrefixNumerics",
+    "Reach285.LeafNumerics",
+    "Reach285.StateEmbedding",
+    "Reach285.SelectorSwitch",
+    "Reach285.Resample",
+    "Reach285.Grid",
+    "Reach285.ChangeProtocol",
+    "Reach285.SelectError",
+    "Reach285.CorrectionLaw",
+    "Reach285.ChangeSampling",
+    "Reach285.ChangeLaw",
+    "Reach285.CheckerEmbedding",
+    "Reach285.CheckerBudget",
+    "Reach285.CheckerLate",
+    "Reach285.CheckerError",
+    "Reach285.CheckerLateBudget",
+    "Reach285.Lemma3",
+    "Reach285.RelabelHardness",
+    "Reach285.TreeHardness",
+    "Reach285.RootError",
+    "Reach285.FinalProof"
+  ],
+  "external_imports": [
+    "Definitions.Def_TCS500_A_Streams",
+    "Mathlib.Algebra.Group.Fin.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Field.Rat",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.Rat.BigOperators",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Ring",
+    "Std"
+  ],
+  "source_files": {
+    "Reach285.Tape": {
+      "original_sha256": "81f0d94c673aa5dc20535745ebf70250832851678a2be33172973a1a7320e336",
+      "import_header_lines": 1
+    },
+    "Reach285.Window": {
+      "original_sha256": "b1b96874f1bacddeaffa77e2d2409b37253c371e5c34a864cd3f206851e2adf5",
+      "import_header_lines": 1
+    },
+    "Reach285.Bounds": {
+      "original_sha256": "5b422c7515b24dd4bd2e6443099875312c723119ba25a2e66f97b44ae4c0f056",
+      "import_header_lines": 1
+    },
+    "Reach285.Packet": {
+      "original_sha256": "958ab3e50222683133d9dfeef800afec8c15a3f4790e3f4183b6e444278450f6",
+      "import_header_lines": 1
+    },
+    "Reach285.StreamFacts": {
+      "original_sha256": "ff22b9bfd3ebd0088a8fc7a604b8c17317b25c05e3b5e758f3c36a87de14bffa",
+      "import_header_lines": 1
+    },
+    "Reach285.InputSize": {
+      "original_sha256": "3acd6be57bdb08c659f314bd35d395c4f96101bafa71c4b0e91bd0d7a0c0f5d7",
+      "import_header_lines": 1
+    },
+    "Reach285.Wire": {
+      "original_sha256": "22c33156eee769df29ec9f2aad8aac7be6754b943e4190742549560a7be85f82",
+      "import_header_lines": 2
+    },
+    "Reach285.LocalStep": {
+      "original_sha256": "282fe1d63e8e1560522c460a9a959ac22f9adc9c21e6f2b0b44718f5a613545b",
+      "import_header_lines": 1
+    },
+    "Reach285.Block": {
+      "original_sha256": "c213aa7e5642047c9252e7a522a1f4e43a9f96e25e5ca939638d6b4a0cffb29a",
+      "import_header_lines": 1
+    },
+    "Reach285.Protocol": {
+      "original_sha256": "631c2e1ca168c82c8c6d4a8971281f7769b39c859e8476db240b251dcb06418d",
+      "import_header_lines": 2
+    },
+    "Reach285.Coins": {
+      "original_sha256": "9bb17b12ac321818bbb428cfed3e087620c6d1729bea7b715d46f48dd1690d54",
+      "import_header_lines": 1
+    },
+    "Reach285.Adaptive": {
+      "original_sha256": "2057b36cc876001528fc2bfadec7915260ee4327d1537dcfd6ea72b846d18200",
+      "import_header_lines": 1
+    },
+    "Reach285.Clock": {
+      "original_sha256": "6b85fd81ce494d09aad600e3a8423fb73046bc44227c25091e165c221abd408e",
+      "import_header_lines": 2
+    },
+    "Reach285.Simulation": {
+      "original_sha256": "7497d6db2ffe05316f7bbca23a9b6b6df3984895406be56ddee8441463034953",
+      "import_header_lines": 2
+    },
+    "Reach285.OutputGap": {
+      "original_sha256": "f09fdbbf686fbdf9f319c22751670d70f07997c2f5306e7f9d70d074d0625b63",
+      "import_header_lines": 1
+    },
+    "Reach285.Success": {
+      "original_sha256": "2f5e085e3d79c631ae2cc2c428c5c94b38f31eeb0e8e1e43a94edc0037bb24d4",
+      "import_header_lines": 2
+    },
+    "Reach285.Alternating": {
+      "original_sha256": "b753588c01ab90c67a4dda62db6350e4e165279232d387c9ae8c5a2214a3022c",
+      "import_header_lines": 1
+    },
+    "Reach285.Samples": {
+      "original_sha256": "2ebd8e888cdeec265259252c512334701f2760603b14d5a5618c6efa762a7a77",
+      "import_header_lines": 1
+    },
+    "Reach285.FixedCoins": {
+      "original_sha256": "b9c77ab788bfc86227db5c398570ee2490805f4ca2e812457cfed33d58f2d932",
+      "import_header_lines": 1
+    },
+    "Reach285.Budget": {
+      "original_sha256": "9771f78daad32e5b787947b2edce29be70405ef853df64101a05814d00e5827a",
+      "import_header_lines": 1
+    },
+    "Reach285.Reduction": {
+      "original_sha256": "6d0a77d518822d8aeaabc171ec90d707587c84f929313e9a0bdeeb3f028dee14",
+      "import_header_lines": 3
+    },
+    "Reach285.Marginal": {
+      "original_sha256": "29a9f75dbfc9f226709e41a8e81e67173d525b99df88fd9ebf36f9738b5b857b",
+      "import_header_lines": 1
+    },
+    "Reach285.KL": {
+      "original_sha256": "dc0f8d82e7ef3f230db41ec3146c62ed86913d5dd96905ae0c892e77d042bb75",
+      "import_header_lines": 1
+    },
+    "Reach285.Entropy": {
+      "original_sha256": "b00ea4d02634253b018aa8364a40ef2a213d3199024cf06cbe85cb43d87f463e",
+      "import_header_lines": 1
+    },
+    "Reach285.InfoChain": {
+      "original_sha256": "d70a6d727bdc826f000f8a6d55e7a86ec2921ae87a063b7d4747f11f651d6a0f",
+      "import_header_lines": 1
+    },
+    "Reach285.TraceInfo": {
+      "original_sha256": "626475b6a36e3bc7e4714d29ae510a2688d4a54d0951723e56b99a24d1260f36",
+      "import_header_lines": 2
+    },
+    "Reach285.Reweight": {
+      "original_sha256": "a17a274b15c32caea1665c1b58c32a3262eef3f3d8d28115760e442e659b469b",
+      "import_header_lines": 1
+    },
+    "Reach285.FairSites": {
+      "original_sha256": "8bd783600483b8621c895f2df45ce355acc891b4679c4324b8f7cb8e56973601",
+      "import_header_lines": 1
+    },
+    "Reach285.Hellinger": {
+      "original_sha256": "726c8f0bf003680a992f647a91458c90e3be3d7bfb04dfa4ce6d871b985b6fe9",
+      "import_header_lines": 1
+    },
+    "Reach285.ForgetSite": {
+      "original_sha256": "39a3b669af0b1f0d656c76ac6af2c8e03bf642d6383751708ede74bfec8aafeb",
+      "import_header_lines": 3
+    },
+    "Reach285.ArcSplit": {
+      "original_sha256": "426e2f57b98d06b7842105eea8504735ce4938d306007e818eaf7af2ae082225",
+      "import_header_lines": 1
+    },
+    "Reach285.FiveLayers": {
+      "original_sha256": "105aeea85e8f58db21b7fdca28025dffccfa5cbdb47caf859b953c55bbb06d84",
+      "import_header_lines": 3
+    },
+    "Reach285.Independent": {
+      "original_sha256": "56bc905b248cc3c1dfff112315fcabe00fdc3a8a88df4ed39644390e7a898bc0",
+      "import_header_lines": 1
+    },
+    "Reach285.Rectangle": {
+      "original_sha256": "10102a8bc36f7234a0cc51b9ba70e39d66ab261f304d76867fa92b6c920f2e47",
+      "import_header_lines": 1
+    },
+    "Reach285.Switch": {
+      "original_sha256": "04297af2071c12b1fd13250f79d286cfbee0ddbf0bd9e946f99a5267ae47d1f2",
+      "import_header_lines": 3
+    },
+    "Reach285.Pinsker": {
+      "original_sha256": "486c6256f447d30743e04bec17a6af24e9068947484bc939a5dfde01fc414872",
+      "import_header_lines": 1
+    },
+    "Reach285.Move": {
+      "original_sha256": "e32693c69e55893a5cb07125b8efc45ff907f237e5cbee49f28a3ddfcf63f80b",
+      "import_header_lines": 2
+    },
+    "Reach285.MatrixCost": {
+      "original_sha256": "1f036f576e628084475726baf75012a1dd52418a2e1f8906112c9e6e398fa75f",
+      "import_header_lines": 2
+    },
+    "Reach285.Matching": {
+      "original_sha256": "417992ed97e017c55cb5f7828481f5a4f512310081331b6aa5fbcb8cfb0c157e",
+      "import_header_lines": 4
+    },
+    "Reach285.BaseBound": {
+      "original_sha256": "a04d2e374c6236645d805bc464adece98eda2661ac71a36c63c9102a66a6e240",
+      "import_header_lines": 3
+    },
+    "Reach285.ForceEvent": {
+      "original_sha256": "108942bd05da78d45918101f8de18f8f06a1eca7b9ae10eef1f7b6562431261b",
+      "import_header_lines": 1
+    },
+    "Reach285.SplitDraw": {
+      "original_sha256": "d3b86abbd99acb7c65b0ffe579b85729225675931c775fca7025c1020f8e621c",
+      "import_header_lines": 3
+    },
+    "Reach285.BaseMatrix": {
+      "original_sha256": "c40850facfa460c946bf3fbe337830131259f1e5d4fd49a30472998f63998191",
+      "import_header_lines": 1
+    },
+    "Reach285.ForceBits": {
+      "original_sha256": "ba821bb2c0559b6af28a21b0d5693f0ffcbf7ea8902ed5161e8dcc885b963fcf",
+      "import_header_lines": 2
+    },
+    "Reach285.BaseInputs": {
+      "original_sha256": "f31e7036a6481d2aa3087a3cd6e86e7e9464a15e848f27fe940d055de41c00af",
+      "import_header_lines": 2
+    },
+    "Reach285.BaseProtocol": {
+      "original_sha256": "d64492ccb96e893888e7b6202b061d6bf475eb029e0165bbe23d6b95e0c2ed01",
+      "import_header_lines": 1
+    },
+    "Reach285.BaseCosts": {
+      "original_sha256": "df90ea6bd229f57f310f73d14bd67f48dc6a41d842aee702f8f3c259ef9a9ba0",
+      "import_header_lines": 1
+    },
+    "Reach285.MarkedLaw": {
+      "original_sha256": "ce75b3e2b7cdfc51f358156363dc5c665e46fa938b0b90e0c34fcda8188bd457",
+      "import_header_lines": 1
+    },
+    "Reach285.SwapSites": {
+      "original_sha256": "cdba58c97d48c9290614f5d9d86ebc60f0699f1f6d1b701a9433ec84cdf9817c",
+      "import_header_lines": 2
+    },
+    "Reach285.BaseTransfer": {
+      "original_sha256": "dc2eb7bca0bea775395c9e384ec1ec86d2606b0cbe7a80f8037b4cde89fb33b9",
+      "import_header_lines": 4
+    },
+    "Reach285.BaseBudget": {
+      "original_sha256": "9087ef9339060d7bb5db8a306dde195ad2c9c0e794256f28e131ce6fc4c791b6",
+      "import_header_lines": 1
+    },
+    "Reach285.BaseAverage": {
+      "original_sha256": "738d4dc5cdf1a290e1a756a16f416b355e2c6aa3bbd8b50d72e074c743df0ef2",
+      "import_header_lines": 2
+    },
+    "Reach285.KernelReweight": {
+      "original_sha256": "7eea349b4958decfccc787ca9a188b385a3af1446774bb8d1a11313ef1932c18",
+      "import_header_lines": 2
+    },
+    "Reach285.BaseObservation": {
+      "original_sha256": "24be1e653d5898b5fd9e161cdc23e0dfc77c218bf30cf9772d9a1e52331a233a",
+      "import_header_lines": 2
+    },
+    "Reach285.BaseDialogue": {
+      "original_sha256": "d37b6e6726f5bffa93850571f64b25e222977653cfef4354f1b7984325c83914",
+      "import_header_lines": 1
+    },
+    "Reach285.JointInfo": {
+      "original_sha256": "7aa007eef82c4c0ab1aeeab1855c492c8f7adfb55a7d8b791c5506ddf2cd863c",
+      "import_header_lines": 2
+    },
+    "Reach285.ConditionalJoint": {
+      "original_sha256": "a917d4129f83ef4e2424403112f0621aced5057dcaa8ecdb869d513276abf98a",
+      "import_header_lines": 1
+    },
+    "Reach285.AcceptInfo": {
+      "original_sha256": "c5d7b6c2c4ff862ef26dabdc0fc1c3ec1f78ec933b886098145604594e91b974",
+      "import_header_lines": 1
+    },
+    "Reach285.CorrectionInfo": {
+      "original_sha256": "11c048a2dae7a8e16c6d2fb016aa97760513e9f7027438379b672da0417ce98b",
+      "import_header_lines": 1
+    },
+    "Reach285.MultiRound": {
+      "original_sha256": "c351271bc50620e0cfb072711a9d5c1adf22f98f9173bc4a1d901378542f5c34",
+      "import_header_lines": 2
+    },
+    "Reach285.HardnessProperty": {
+      "original_sha256": "ef822d0e267a11854f1c89e1b715d01cbfabe5a3815c0e9e3fbf3a385329a9fd",
+      "import_header_lines": 1
+    },
+    "Reach285.AlternatingEmbed": {
+      "original_sha256": "8b3c59a8508c76880c692519cc9433e2265ad2746e19bfd4bf524246d402560b",
+      "import_header_lines": 2
+    },
+    "Reach285.DeterministicLaw": {
+      "original_sha256": "dddeb7ad09d311f8ca8b24ba58bf11170fb9c65515ba64f5e666787cc042d7e1",
+      "import_header_lines": 2
+    },
+    "Reach285.EmbedBudget": {
+      "original_sha256": "55b1eb6608a447098599d9eec456773a2efdc520d53baeec359948b87c986a91",
+      "import_header_lines": 2
+    },
+    "Reach285.BaseSamples": {
+      "original_sha256": "f0bc343a3f58fec38516996095ee285b8f87fb3191b1ef2c9cdfb9751c13189c",
+      "import_header_lines": 1
+    },
+    "Reach285.BasePadded": {
+      "original_sha256": "10c28e61031b9f1c330b612d04add064dd420231b32517acf2c3b64974b0a97f",
+      "import_header_lines": 1
+    },
+    "Reach285.Coordinates": {
+      "original_sha256": "6a29b807ae0505a4133c7012367ac9c43f3f37608d4521cf61fd988302ca74da",
+      "import_header_lines": 1
+    },
+    "Reach285.CoordinateBounds": {
+      "original_sha256": "c3bd6c8190f6c2c5e579ef49316edb49cc6aa24644e3b403b4497092a48696a0",
+      "import_header_lines": 1
+    },
+    "Reach285.Directions": {
+      "original_sha256": "6e6fd72f388cab0ba46c61d43a24d9cc07cef3207e146b6c6d0483a1b059f380",
+      "import_header_lines": 1
+    },
+    "Reach285.GraphShape": {
+      "original_sha256": "0651fafe31bdf9e75c13fb2646fa78d1982b9a9d70c0db451b5e05d5235fce2f",
+      "import_header_lines": 1
+    },
+    "Reach285.GraphCoordinates": {
+      "original_sha256": "dfc1278e6f8321f90ae6727f096ee5d387ef74a0073eb5193051ddec220e2db3",
+      "import_header_lines": 1
+    },
+    "Reach285.GraphArcs": {
+      "original_sha256": "c0e2006bad46bc8fc6013b86bba2adc79d25d5000ae44abfa21718b5e4f55440",
+      "import_header_lines": 1
+    },
+    "Reach285.GraphBudget": {
+      "original_sha256": "4596e1cdc4e74d4be026804ac5558fd279ad1738771051251df45472a58d8bbd",
+      "import_header_lines": 1
+    },
+    "Reach285.GraphLocal": {
+      "original_sha256": "69e0dd6b029e53bf74fb71c0f17de77f6c6ed46cecb4f6b78dc75ae8a7aec3c3",
+      "import_header_lines": 2
+    },
+    "Reach285.Energy": {
+      "original_sha256": "49250e08cfc57e6d4bdd0847dae73298c48bb0119eaccb0ab769ed606e5b42e6",
+      "import_header_lines": 1
+    },
+    "Reach285.GeometricEnergy": {
+      "original_sha256": "c66fb534ccbc6cac939d0a5d8a01d1085d6b7fe27ca0181f26da12bc00c00e7c",
+      "import_header_lines": 2
+    },
+    "Reach285.GraphTrace": {
+      "original_sha256": "030ac61217781bf469f8d728a595b92d4be5a02a7afc04f1ed7367e3ae867a7d",
+      "import_header_lines": 2
+    },
+    "Reach285.TraceSegments": {
+      "original_sha256": "50e79292a92d8cdd40c47f5ccf91d7bf828894db9e2cd368c85acad5af343158",
+      "import_header_lines": 1
+    },
+    "Reach285.TraceEnergy": {
+      "original_sha256": "cd164ad4d60c99b4c8a1c03642e9f4aee5529eabc7cba1a99b47cf8b9ecbbe0f",
+      "import_header_lines": 1
+    },
+    "Reach285.MacroEnergy": {
+      "original_sha256": "6019b91ee90d02a59db30aa7f7d9b26d246e3b95b22a7e6b1ec35de2c19bb83d",
+      "import_header_lines": 1
+    },
+    "Reach285.WalkBridge": {
+      "original_sha256": "22af2bca7c0cf25eb182da0cb1b4b18e92f19b4af4ae6d1b2593615b3fd449c0",
+      "import_header_lines": 1
+    },
+    "Reach285.ChildProduct": {
+      "original_sha256": "44e75eb42fead962fbfddec1443bd9809e73d3096604e916918cd833c3b53827",
+      "import_header_lines": 2
+    },
+    "Reach285.ChildSampling": {
+      "original_sha256": "dfdbea6c007b1e8fa9f60bc1fcd546e4d515134808c8dd4155166bcf48a7d0a0",
+      "import_header_lines": 1
+    },
+    "Reach285.RoundBudget": {
+      "original_sha256": "ae3933b7efafb997936684e71fd4d150b65095791ca63482882670fd2b30a65b",
+      "import_header_lines": 1
+    },
+    "Reach285.OrFamily": {
+      "original_sha256": "19657505af6fa40503ee36ec98dabf4714f88aac2dac9fe3c3aea13ea70272ec",
+      "import_header_lines": 2
+    },
+    "Reach285.SelectBudget": {
+      "original_sha256": "701a1a7d02e631e639acb5ca2e7a4c519bf73a84bdbb7543ea59739d98abe184",
+      "import_header_lines": 1
+    },
+    "Reach285.SelectFamily": {
+      "original_sha256": "30953e845bdb4a06c7d0205e62709304de82e731e3bddbeea2d1c90f5da2e411",
+      "import_header_lines": 1
+    },
+    "Reach285.BaseFamily": {
+      "original_sha256": "397e6cd810d0559c71254d23ceb53ee28d61ad5350c2d6efac64dd1b930010ec",
+      "import_header_lines": 2
+    },
+    "Reach285.LogicalSuccess": {
+      "original_sha256": "1ac4c322c1cebc8391b7a95421a9eb16de769d8a65e047a58a7ce1cc60355a2b",
+      "import_header_lines": 4
+    },
+    "Reach285.LogicalSupport": {
+      "original_sha256": "55a043705d9d084947bcdaff7b0c50e5e932a8899c0832900cc1710cf8c88a93",
+      "import_header_lines": 1
+    },
+    "Reach285.ZeroRecovery": {
+      "original_sha256": "bbc3393de1d2d1c8857e6e4c3b5c24e6fb8fb72d221266c100f2577615e0c2e9",
+      "import_header_lines": 1
+    },
+    "Reach285.MixedCopies": {
+      "original_sha256": "3c2ae412b6126740cfe2782c80e04f256e34e2d760a27f30246dde4a7fb384c3",
+      "import_header_lines": 1
+    },
+    "Reach285.MixedSegments": {
+      "original_sha256": "56de3097cb891021b0003eb1f82dfda1c945ddc8afb279c988c14f80c2d8f13e",
+      "import_header_lines": 1
+    },
+    "Reach285.MixedPaths": {
+      "original_sha256": "ce7e8926ea446e38a6ac05c601732312f01885f4aaadc4f816b533c9df932877",
+      "import_header_lines": 1
+    },
+    "Reach285.ReverseSuccess": {
+      "original_sha256": "ca7ca3d6747ad84fecbdb80217414eef3550b85df7518126be7b1a08aeebdbeb",
+      "import_header_lines": 1
+    },
+    "Reach285.GraphCorrectness": {
+      "original_sha256": "39e4fe260ececa08d99da959816b0709a2de7c7c9b910560011b329561f64788",
+      "import_header_lines": 1
+    },
+    "Reach285.RecursiveSamples": {
+      "original_sha256": "14e41a871b1eaf057938075a54fb138c7b2aa0de30d7dfbe1e4a91b38d00cc33",
+      "import_header_lines": 1
+    },
+    "Reach285.GraphHardPair": {
+      "original_sha256": "1a143dd26bda84f73f10b13a29d8437669d55224824ed5aedf1e16657b58f933",
+      "import_header_lines": 2
+    },
+    "Reach285.Schedule": {
+      "original_sha256": "ecf4fc8a8662f95aead76ae6d6908708f2d21b7824b5cfbaea7dd4fbb21950b1",
+      "import_header_lines": 7
+    },
+    "Reach285.TreeNumerics": {
+      "original_sha256": "9421648bde4da9d48094feac7fbcdc1f06d112e1ff5976a58d7a55c8da16b47e",
+      "import_header_lines": 1
+    },
+    "Reach285.RecursionTree": {
+      "original_sha256": "f0b3cc271a7c3e1f86fbde53f5ddb475d13a3257a67060af9ddcc69e18635c50",
+      "import_header_lines": 2
+    },
+    "Reach285.ConcreteSamples": {
+      "original_sha256": "431df4db4789a26fa6faa829c38e29ec115ff2e1c1e44f7be83f2844d0e29fa1",
+      "import_header_lines": 1
+    },
+    "Reach285.PrefixNumerics": {
+      "original_sha256": "35e9adf9ee70b18ea71c5890fa8f018dd100b988e201a6d2d5e28cd6a290d5d4",
+      "import_header_lines": 1
+    },
+    "Reach285.LeafNumerics": {
+      "original_sha256": "55267eb511ec8468ad558cf5b73c40946a1b58e92d31029d13be849d6a341971",
+      "import_header_lines": 1
+    },
+    "Reach285.StateEmbedding": {
+      "original_sha256": "953a324e818d56c1f7babe480f6bcedaee292ad0fd47954216c43abaecedeb2b",
+      "import_header_lines": 1
+    },
+    "Reach285.SelectorSwitch": {
+      "original_sha256": "7ee959124d0355a0154a7c89af8e5831af98a1bd5c64ecd892d4a7f8593392a2",
+      "import_header_lines": 1
+    },
+    "Reach285.Resample": {
+      "original_sha256": "a1c6ef99541a73e4d8993d51c8b889f1b281e1212233419329a141d64795ed0c",
+      "import_header_lines": 1
+    },
+    "Reach285.Grid": {
+      "original_sha256": "5fc35a2fb6d6b6216f8313a5d930fe3ba6f3040333a7cc9332d2aac110bc1e8e",
+      "import_header_lines": 2
+    },
+    "Reach285.ChangeProtocol": {
+      "original_sha256": "497b4f49a494c11ea0ba196007061dbcc39b04463f3a7d4a82de6d1b0ee88c34",
+      "import_header_lines": 2
+    },
+    "Reach285.SelectError": {
+      "original_sha256": "b46fd807825d0a40eb8f6611073f9312242bc96cdb4f6ca3e25a063ab2545dc0",
+      "import_header_lines": 1
+    },
+    "Reach285.CorrectionLaw": {
+      "original_sha256": "906db0ed55c02f61a98ada211a57eaf0c55d0c8c4247e76677b03ba950b948ed",
+      "import_header_lines": 1
+    },
+    "Reach285.ChangeSampling": {
+      "original_sha256": "2fa07258836f21f6f9c54e358dcc204e3d43a70cd963fca003c4d9531feb3847",
+      "import_header_lines": 2
+    },
+    "Reach285.ChangeLaw": {
+      "original_sha256": "28e45e80ade9a18aeabd0bd1d22f971adc2a7eceaa5ae143f985a03c17cc5e44",
+      "import_header_lines": 1
+    },
+    "Reach285.CheckerEmbedding": {
+      "original_sha256": "2a45f9ac99ce9d5623004b4e7ebb17b140330940c41d2170630f2a6f21245aa8",
+      "import_header_lines": 2
+    },
+    "Reach285.CheckerBudget": {
+      "original_sha256": "626e1a37535d8fb15cc9a2acdad9ab5b49959695ecf41cccc154694829f4d533",
+      "import_header_lines": 1
+    },
+    "Reach285.CheckerLate": {
+      "original_sha256": "d13f1ef7e32ead55e3d01bde338bd73f72549a4d4945a902c56f0ea0636ef0eb",
+      "import_header_lines": 1
+    },
+    "Reach285.CheckerError": {
+      "original_sha256": "2f5ad9cf106e4b318cdb006ee90a45d886e5f71633ecf5fdf424d3dfb7d4addf",
+      "import_header_lines": 1
+    },
+    "Reach285.CheckerLateBudget": {
+      "original_sha256": "f011e3612c0eb5f88040df2c5f6043776774bb325192288e35c291ccca89bbf6",
+      "import_header_lines": 1
+    },
+    "Reach285.Lemma3": {
+      "original_sha256": "c3624460217dfea12eeb6b5398a698f02acf6936a39a5053cd7c0606d398647a",
+      "import_header_lines": 2
+    },
+    "Reach285.RelabelHardness": {
+      "original_sha256": "e50d4419f89b8c5ef98eb8a131cf4271f4dc3ee766fcb4feeed7e8a9e0f8606e",
+      "import_header_lines": 2
+    },
+    "Reach285.TreeHardness": {
+      "original_sha256": "65cf2fff8722852f5c956bb6853bf2f79b8c54eeed22535354c56d1b4b233294",
+      "import_header_lines": 2
+    },
+    "Reach285.RootError": {
+      "original_sha256": "80587bb3b2bace768ac2fcbeaa64ddfc63f6b269444a4f38a54c8749eeeabe61",
+      "import_header_lines": 1
+    },
+    "Reach285.FinalProof": {
+      "original_sha256": "d348f648ef989ae71960f1a793111235c49e872894d98e483641c9a55c4a3636",
+      "import_header_lines": 2
+    }
+  },
+  "solution_sha256": "9b54771b4b008d8d940d6fa211e34b5fbbb0101d80784210c7d63ecae41f90c4"
+}

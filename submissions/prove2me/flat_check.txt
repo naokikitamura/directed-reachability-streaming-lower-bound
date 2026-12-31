@@ -1,0 +1,616 @@
+../submission/solution_check.lean:8129:10: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:8212:0: warning: automatically included section variable(s) unused in theorem `Reach285.AltEmbed.fullKernel_law`:
+  [Fintype Θ]
+  [Fintype I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Θ] [Fintype I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:9242:82: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../submission/solution_check.lean:9242:82: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../submission/solution_check.lean:9247:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:9322:74: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../submission/solution_check.lean:9322:74: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../submission/solution_check.lean:9379:2: warning: Unused tactic linter: `change _ ↔ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../submission/solution_check.lean:9595:52: warning: This simp argument is unused:
+  BasePadded.stage
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BasePadded.publicArc, baseKind] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:9816:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:9818:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:10462:27: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:10463:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:10480:27: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:10481:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:10503:27: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:10504:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:10948:32: warning: This simp argument is unused:
+  Fin.val_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [virtualIdx, ordinaryIdx, Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.cons_val_zero,
+    Matrix.cons_val_succ, Matrix.cons_val_fin_one, Fin.val_zero, Fin.val_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:11173:71: warning: This simp argument is unused:
+  scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Trace.Pt, h0, h1, startKey, finishKey, atPlace, root, pos, Geo.clock, E, energy, Geo.sq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13362:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13363:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13377:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13378:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13398:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13399:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13397:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:13493:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:13500:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:13532:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13533:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13513:73: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../submission/solution_check.lean:13513:73: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../submission/solution_check.lean:13564:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13564:59: warning: This simp argument is unused:
+  liftL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13565:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13596:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13597:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13628:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13628:65: warning: This simp argument is unused:
+  liftB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13629:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13660:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13661:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13692:40: warning: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13692:71: warning: This simp argument is unused:
+  liftR
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:13693:6: warning: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:14042:2: warning: exponent 272 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14292:23: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [limit, pow_succ, mul_left_comm, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:14347:2: warning: exponent 68650 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14350:2: warning: exponent 35882 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14365:31: warning: exponent 519 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14380:43: warning: exponent 32768 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14502:22: warning: exponent 32773 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14710:21: warning: exponent 35885 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14727:2: warning: exponent 3637 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14750:2: warning: exponent 3637 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+../submission/solution_check.lean:14804:6: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../submission/solution_check.lean:14804:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../submission/solution_check.lean:14819:6: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../submission/solution_check.lean:14819:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../submission/solution_check.lean:14832:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:15451:0: warning: automatically included section variable(s) unused in theorem `Reach285.SelectorSwitch.info_at`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:15475:0: warning: automatically included section variable(s) unused in theorem `Reach285.SelectorSwitch.tv_at`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:16843:0: warning: automatically included section variable(s) unused in theorem `Reach285.ChangeLaw.forget_codes`:
+  [Fintype P]
+  [Fintype C]
+  [Fintype A]
+  [Fintype B]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  P] [Fintype
+  C] [Fintype
+  A] [Fintype
+  B] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq A] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:16917:0: warning: automatically included section variable(s) unused in theorem `Reach285.ChangeLaw.supported_prefix`:
+  [Fintype P]
+  [Fintype C]
+  [Fintype A]
+  [Fintype B]
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] [Fintype C] [Fintype A] [Fintype B] [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:16985:45: warning: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Finset.sum_mul, hz, one_mul, (coinLaw_law N _).mass, mul_one, hx]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:16985:85: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Finset.sum_mul, hz, one_mul, ← Finset.mul_sum, (coinLaw_law N _).mass, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:17063:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.context_mass`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17088:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.central_run`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17126:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.run_inserted`:
+  [Fintype S]
+  [Fintype R]
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [Fintype R] [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17276:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.recordChannel_law`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17285:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.early`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17297:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.late`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17308:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.late_decoded`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17350:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerBudget.parent_mass`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17372:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerBudget.comparison_law`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17494:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.swap_mass`:
+  [DecidableEq G]
+  [DecidableEq H]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] [DecidableEq H] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17516:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.record_at`:
+  [Fintype H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+  [Fintype P]
+  [Fintype C]
+  [Fintype D]
+  [Fintype E]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  H] [Fintype
+  L] [Fintype
+  U] [Fintype
+  V] [Fintype
+  R] [Fintype
+  P] [Fintype
+  C] [Fintype
+  D] [Fintype
+  E] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17548:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.comparison_group_budget`:
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17584:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.rect_map`:
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17620:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.truePair_law`:
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17788:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerError.fullRaw_law`:
+  [Fintype S]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17873:69: warning: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, mul_one, Finset.sum_sub_distrib, ← Finset.sum_mul, (fullRaw_law B false v).mass,
+    one_mul] at h
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:17888:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerError.fullWeight_eq`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17900:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerError.mean_gap`:
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:17953:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../submission/solution_check.lean:17981:0: warning: automatically included section variable(s) unused in theorem `Reach285.CheckerError.parent_mix`:
+  [Fintype R]
+  [Fintype P]
+  [Fintype C]
+  [Fintype D]
+  [Fintype E]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  R] [Fintype
+  P] [Fintype
+  C] [Fintype
+  D] [Fintype
+  E] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../submission/solution_check.lean:18007:38: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [push, Function.comp_apply, groupOf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../submission/solution_check.lean:18396:38: warning: Variable name `g` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _g
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m42.714s
+user	7m15.216s
+sys	0m23.508s
